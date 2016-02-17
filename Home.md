@@ -1,0 +1,3 @@
+# ShareTwo – Úw SharePoint Detacheringspartner
+
+ShareTwo is een professionele ICT-dienstverlener op het gebied van SharePoint detachering gericht op bedrijven en organisaties in Limburg en Brabant. Wij weten welke service u van ons verwacht en we weten welke expertise onze consultants moeten leveren. Wij begrijpen uw behoefte en bieden de juiste expertise en de juiste persoon aan om in uw behoefte te voldoen.
